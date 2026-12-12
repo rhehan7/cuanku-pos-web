@@ -1,0 +1,58 @@
+/* Gaya bersama halaman web Cuanku PoS (beranda + kebijakan privasi). Warna = token primary aplikasi (#006874). */
+:root {
+  --primary: #006874;
+  --on-primary: #ffffff;
+  --ink: #191c1d;
+  --muted: #3f484a;
+  --surface: #f5fafb;
+  --line: #bfc8ca;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: var(--ink);
+  background: var(--surface);
+}
+
+header {
+  background: var(--primary);
+  color: var(--on-primary);
+  padding: 2rem 1.25rem;
+}
+
+header .wrap { display: flex; flex-direction: column; gap: 0.25rem; }
+header a { color: var(--on-primary); }
+.brand { font-size: 1.75rem; font-weight: 800; letter-spacing: -0.01em; margin: 0; }
+.tagline { margin: 0; opacity: 0.92; }
+
+.wrap { max-width: 44rem; margin: 0 auto; }
+main { padding: 1.5rem 1.25rem 3rem; }
+
+h1, h2 { line-height: 1.3; }
+h1 { font-size: 1.6rem; margin-top: 0.5rem; }
+h2 { font-size: 1.25rem; margin-top: 2rem; }
+
+a { color: var(--primary); text-underline-offset: 0.15em; }
+a:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+
+.card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  margin: 1rem 0;
+}
+
+.note { color: var(--muted); font-size: 0.95rem; }
+
+footer {
+  border-top: 1px solid var(--line);
+  padding: 1.25rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
